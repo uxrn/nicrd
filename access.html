@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do I access my .rd domain? | RDNIC</title>
+<meta name="description" content="Open a .rd Rhodesia TLD name with a Handshake resolver (HNS DoH, Easy HNS, HNSDNS, Namebase Wallet), a gateway (.hn.sb or .hns.best), or by appending .td.">
+<meta name="keywords" content="Rhodesia tld, rd tld, rd nic, .rd tld, .rd NIC, Rhodesia ccTLD, decentralized ccTLD, cheapest ccTLD, unrestricted registration ccTLD, private ccTLD, handshake tld, hns cctld, RDNIC, nic.rd.td, nic.rd, Handshake domain">
+<link rel="canonical" href="https://nic.rd.td/access.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="How do I access my .rd domain? | RDNIC">
+<meta property="og:description" content="Open a .rd Rhodesia TLD name with a Handshake resolver (HNS DoH, Easy HNS, HNSDNS, Namebase Wallet), a gateway (.hn.sb or .hns.best), or by appending .td.">
+<meta property="og:url" content="https://nic.rd.td/access.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://nic.rd.td/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nic.rd.td/"},{"@type":"ListItem","position":2,"name":"Access a .rd domain","item":"https://nic.rd.td/access.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="sheet">
+<div data-component="header"></div>
+<div class="layout">
+<div data-component="sidebar-left"></div>
+<main id="content" class="content prose">
+<p class="crumbs"><a href="index.html">Home</a> > Access a .rd domain</p>
+<h1>How do I access my .rd domain?</h1>
+<p class="lede">Open a .rd Rhodesia TLD name with a Handshake resolver (HNS DoH, Easy HNS, HNSDNS, Namebase Wallet), a gateway (<code class="mono">.hn.sb</code> or <code class="mono">.hns.best</code>), or by appending <code class="mono">.td</code>.</p>
+<p>Ordinary DNS resolvers only know the IANA root. The .RD TLD is on the Handshake root. Three ways through are listed below. After the name resolves, the site is on <code class="mono">http://</code> until HTTPS is configured separately.</p>
+<h2>Resolvers</h2>
+<p>Point the browser or the operating system at a Handshake-compatible resolver and type the name itself: <code class="mono">example.rd</code>. No suffix. These resolvers are in the Quick Links sidebar:</p>
+<ul>
+<li><a href="https://welcome.hnsdoh.com/?utm_source=nic.rd.td">HNS DoH</a> — DNS over HTTPS setup for Handshake.</li>
+<li><a href="https://easyhns.com/?utm_source=nic.rd.td">Easy HNS</a> — a short setup path for a normal browser.</li>
+<li><a href="https://hnsdns.com/?utm_source=nic.rd.td">HNSDNS</a> — public Handshake DNS.</li>
+<li><a href="https://namebase.io/wallet/?utm_source=nic.rd.td">Namebase Wallet</a> — resolves names from the wallet used to manage the registration.</li>
+</ul>
+<p>Further reading: <a href="https://learnhns.com/?utm_source=nic.rd.td">LearnHNS</a> and <a href="https://bobwallet.org/?utm_source=nic.rd.td">Bob Wallet</a>.</p>
+<h2>Gateways</h2>
+<p>A gateway is a normal DNS name that proxies a Handshake name, so you do not change resolvers. Append the gateway to the full .rd name:</p>
+<ul>
+<li><code class="mono">example.rd.hn.sb</code> - <a href="http://hn.sb/?utm_source=nic.rd.td">hn.sb</a></li>
+<li><code class="mono">example.rd.hns.best</code> - <a href="http://hns.best/?utm_source=nic.rd.td">hns.best</a></li>
+</ul>
+<div class="notice">The rd.td and hn.sb proxy gateways are for testing only and should not be used in production URLs of a site.</div>
+<h2 id="td-bridge">Appending .td</h2>
+<p>This centre provides a bridge on the Handshake name <code class="mono">rd.td</code>, alongside hn.sb. For .rd names, append <code class="mono">.td</code>:</p>
+<ul>
+<li><code class="mono">example.rd.td</code> resolves the name <code class="mono">example.rd</code></li>
+<li><code class="mono">nic.rd</code> is reserved for RDNIC. <code class="mono">nic.rd</code> is set to redirect to <a href="https://nic.rd.td/">nic.rd.td</a></li>
+</ul>
+<p>The DNS name for RDNIC is nic.rd.td. The HNS name is nic.rd.</p>
+<h2>When the banner says the name was not found</h2>
+<p>Gateways that cannot resolve a name send visitors to a registry page with <code class="mono">?notfound=</code> in the URL. This site shows a red banner: the name could not be resolved because it has no DNS records, the host is set up wrong, or the name does not exist. Register it from <a href="registration.html">the search page</a>, or try fixing the DNS records.</p>
+</main>
+<div data-component="sidebar-right"></div>
+</div>
+<div data-component="footer"></div>
+</div>
+<script src="components/header.js"></script>
+<script src="components/sidebar-left.js"></script>
+<script src="components/sidebar-right.js"></script>
+<script src="components/footer.js"></script>
+<script src="script.js"></script>
+<script src="components.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do I make a .rd website? | RDNIC</title>
+<meta name="description" content="Register a .rd name, host the files, and point DNS. Hosts: host.limo, DNSimple, AWS Route 53, and Namebase, plus GitHub Pages for static sites.">
+<meta name="keywords" content="Rhodesia tld, rd tld, rd nic, .rd tld, .rd NIC, Rhodesia ccTLD, decentralized ccTLD, cheapest ccTLD, unrestricted registration ccTLD, private ccTLD, handshake tld, hns cctld, RDNIC, nic.rd.td, nic.rd, Handshake domain">
+<link rel="canonical" href="https://nic.rd.td/make-a-website.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="How do I make a .rd website? | RDNIC">
+<meta property="og:description" content="Register a .rd name, host the files, and point DNS. Hosts: host.limo, DNSimple, AWS Route 53, and Namebase, plus GitHub Pages for static sites.">
+<meta property="og:url" content="https://nic.rd.td/make-a-website.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://nic.rd.td/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nic.rd.td/"},{"@type":"ListItem","position":2,"name":"Make a .rd website","item":"https://nic.rd.td/make-a-website.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Make a .rd website","description":"Register a .rd name, host the files, and point DNS. Hosts: host.limo, DNSimple, AWS Route 53, and Namebase, plus GitHub Pages for static sites.","step":[{"@type":"HowToStep","name":"Register the name","text":"Search and register a second-level .rd name at Namebase."},{"@type":"HowToStep","name":"Build and upload the site","text":"Publish files to a host such as GitHub Pages or any web host."},{"@type":"HowToStep","name":"Set DNS","text":"Point the .rd name at the host using Namebase, host.limo, DNSimple, or Route 53."},{"@type":"HowToStep","name":"Test","text":"Open the name with a Handshake resolver or by appending .td, .hn.sb, or .hns.best."}]}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="sheet">
+<div data-component="header"></div>
+<div class="layout">
+<div data-component="sidebar-left"></div>
+<main id="content" class="content prose">
+<p class="crumbs"><a href="index.html">Home</a> > Make a .rd website</p>
+<h1>How do I make a .rd website?</h1>
+<p class="lede">Register a .rd name, host your files, and point to your DNS host. Some hosts: DNSimple, AWS Route 53, Namebase and host.limo, plus GitHub Pages for static sites.</p>
+<p>Make a .rd website the same way you make any other website. Handshake changes the naming layer, not how hosting works. Build the site, upload it, then set DNS on the .rd name, the naming layer.</p>
+<h2>1. Register the name</h2>
+<p>Search here, then finish checkout at a registrar. The registry price is USD 2.25 per year. Rules for the label (length, premiums, etc) are on the <a href="registration.html">registration page</a>.</p>
+<h2>2. Build it</h2>
+<p>For a simple static website, GitHub Pages is a reasonable free host. Any other host that gives you an IP address or a hostname works too. Website files can live on <a href="https://ipfs.tech/?utm_source=nic.rd.td">IPFS</a> if you want a decentralized host-layer as well.</p>
+<h2>3. Pick a DNS host</h2>
+<p>These are the hosts linked from Quick Links:</p>
+<div class="scroll-x"><table class="data"><thead><tr><th>Host</th><th>Role</th></tr></thead><tbody>
+<tr><td><a href="https://namebase.io/?utm_source=nic.rd.td">Namebase</a></td><td>Registrar for .rd today, and a place to edit the name’s DNS records directly.</td></tr>
+<tr><td><a href="https://host.limo/?utm_source=nic.rd.td">host.limo</a></td><td>Hosting aimed at Handshake names, including static sites.</td></tr>
+<tr><td><a href="https://support.dnsimple.com/articles/dnsimple-and-handshake/?utm_source=nic.rd.td">DNSimple</a></td><td>DNS provider with documented Handshake support. Delegate the name if you already use DNSimple.</td></tr>
+<tr><td><a href="https://aws.amazon.com/route53/?utm_source=nic.rd.td">AWS Route 53</a></td><td>Common DNS provider that works with HNS names.</td></tr>
+<tr><td><a href="https://github.com/pages/?utm_source=nic.rd.td">GitHub Pages</a></td><td>Simple, free DNS provider that works with SLD HNS names.</td></tr>
+</tbody></table></div>
+<h2>4. Point the records</h2>
+<p>A minimal web zone looks like this. These addresses are GitHub Pages IPv4 addresses - if not using GitHub Pages, use your host’s A records.</p>
+<div class="scroll-x"><table class="data"><thead><tr><th>Type</th><th>Host</th><th>Value</th></tr></thead><tbody>
+<tr><td>A</td><td>@</td><td>185.199.108.153</td></tr>
+<tr><td>A</td><td>@</td><td>185.199.109.153</td></tr>
+<tr><td>A</td><td>@</td><td>185.199.110.153</td></tr>
+<tr><td>A</td><td>@</td><td>185.199.111.153</td></tr>
+</tbody></table></div>
+<p>If Namebase is hosting DNS, you add those records in the name’s DNS page. If DNSimple or Route 53 is hosting DNS, set the NS records on the Handshake name to that provider’s nameservers, then edit the zone there.</p>
+<h2>5. Test it!</h2>
+<p>Try visiting your website using the <code class="mono">.td</code> proxy gateway, or use a resolver software. See <a href="access.html">access</a>. It will be accessible via <code class="mono">http://</code> only at first. Some gateways and hosts also terminate TLS in front of the site.</p>
+<div class="notice">The <code class="mono">.td</code> proxy gateway is for testing. Do not use it in production environments of the website. </div>
+</main>
+<div data-component="sidebar-right"></div>
+</div>
+<div data-component="footer"></div>
+</div>
+<script src="components/header.js"></script>
+<script src="components/sidebar-left.js"></script>
+<script src="components/sidebar-right.js"></script>
+<script src="components/footer.js"></script>
+<script src="script.js"></script>
+<script src="components.js"></script>
+</body>
+</html>
